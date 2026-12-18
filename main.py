@@ -7,9 +7,8 @@ its owner late, to /output/entry.txt.
 import os
 
 LINE = (
-    "Guilty, but he drools on me, flips me for the cold side, and "
-    "scheduled 9 a.m. with his ex; I was the only one in bed with "
-    "self-respect."
+    "Fine, he's late because I kept him: he drools on me, flips me "
+    "for the cold side, then acts shocked I learned attachment."
 )
 
 
